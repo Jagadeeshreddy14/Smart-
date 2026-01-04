@@ -1,0 +1,208 @@
+{
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Plus Jakarta Sans, sans-serif",
+        "weights": ["500", "700", "800"],
+        "usage": "Headings, Hero Text, Big Numbers"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "weights": ["400", "500"],
+        "usage": "Paragraphs, UI Labels, Inputs"
+      },
+      "code": {
+        "family": "JetBrains Mono, monospace",
+        "weights": ["400", "500"],
+        "usage": "Code Editors, Test Output, API Keys"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tight font-bold",
+      "h2": "text-3xl md:text-5xl tracking-tight font-bold",
+      "h3": "text-2xl md:text-3xl tracking-tight font-semibold",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "palette": {
+      "name": "Swiss & High-Contrast",
+      "description": "Objective, rigid, functional. Color exists only to guide action.",
+      "base": {
+        "background": "#ffffff",
+        "foreground": "#0f172a",
+        "card": "#ffffff",
+        "card_foreground": "#0f172a",
+        "popover": "#ffffff",
+        "popover_foreground": "#0f172a",
+        "muted": "#f1f5f9",
+        "muted_foreground": "#64748b",
+        "border": "#e2e8f0"
+      },
+      "accents": {
+        "primary": "#0f172a",
+        "primary_foreground": "#f8fafc",
+        "secondary": "#f1f5f9",
+        "secondary_foreground": "#0f172a",
+        "accent": "#f1f5f9",
+        "accent_foreground": "#0f172a",
+        "destructive": "#ef4444",
+        "destructive_foreground": "#f8fafc",
+        "warning": "#f59e0b",
+        "success": "#10b981",
+        "info": "#2563eb"
+      }
+    },
+    "gradients": {
+      "tracing_beam": "linear-gradient(to right, transparent, #2563eb, transparent)",
+      "subtle_glow": "radial-gradient(circle at center, rgba(37,99,235,0.15), transparent 70%)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "0px",
+      "buttons": "0px",
+      "cards": "0px",
+      "inputs": "0px"
+    },
+    "shadows": {
+      "card": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "hover": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05)",
+      "glass": "0 8px 32px 0 rgba(31, 38, 135, 0.07)"
+    },
+    "borders": {
+      "default": "1px solid #e2e8f0",
+      "active": "1px solid #0f172a",
+      "glass": "1px solid rgba(255, 255, 255, 0.18)"
+    },
+    "glassmorphism": {
+      "header": "bg-white/80 backdrop-blur-md border-b border-slate-200/50",
+      "overlay": "bg-black/20 backdrop-blur-sm"
+    }
+  },
+  "component_name": {
+    "buttons": "Shadcn Button (customized: sharp edges, bold text)",
+    "inputs": "Shadcn Input (customized: sharp edges, focus:ring-2 ring-offset-2 ring-slate-900)",
+    "cards": "Shadcn Card (customized: no radius, 1px border, minimal shadow)",
+    "dialogs": "Shadcn Dialog",
+    "dropdowns": "Shadcn DropdownMenu",
+    "tabs": "Shadcn Tabs (customized: underline style or pill style)",
+    "toasts": "Sonner",
+    "charts": "Recharts (via Shadcn Charts)",
+    "calendar": "Shadcn Calendar",
+    "tables": "Shadcn Table (dense, bordered)"
+  },
+  "grids": {
+    "marketing": {
+      "name": "The Tetris Grid",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "rules": "Asymmetry, Visual Tension. Never fill 100% perfectly."
+    },
+    "dashboard": {
+      "name": "The Control Room Grid",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-4",
+      "rules": "Density, Data Correlation. Every pixel utilized. No jagged bottoms."
+    }
+  },
+  "layouts": {
+    "landing_page": {
+      "structure": "Hero (Left Text, Right 3D/Image) -> Feature Grid (Tetris) -> Social Proof (Marquee) -> CTA",
+      "hero_style": "High contrast, large typography, 'Tracing Beam' effect on key elements."
+    },
+    "dashboard": {
+      "structure": "Sidebar (Fixed) -> Topbar (Glass) -> Main Content (Control Room Grid)",
+      "widgets": "Summary Cards (Top) -> Main Charts (Middle) -> Recent Activity (Right/Bottom)"
+    },
+    "test_interface": {
+      "structure": "Split Screen: Left (Question/Instructions) | Right (Code Editor)",
+      "features": "Floating Timer (Top), Webcam Feed (Bottom Left), Tab Switch Warning (Overlay)"
+    }
+  },
+  "motion": {
+    "library": "Framer Motion",
+    "animations": {
+      "fade_in": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.4, "ease": "easeOut" }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      },
+      "hover_lift": {
+        "whileHover": { "y": -2 },
+        "transition": { "duration": 0.2 }
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text, 3:1 for large text.",
+    "focus_states": "Visible focus rings (ring-2 ring-offset-2 ring-slate-900) on all interactive elements.",
+    "aria": "Use aria-labels for icon-only buttons. Ensure form inputs have associated labels.",
+    "reduced_motion": "Respect prefers-reduced-motion media query."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero",
+        "url": "https://images.unsplash.com/photo-1758691737158-18ffa31c0a46?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG1lZXRpbmd8ZW58MHx8fHwxNzY3NTQ3OTM0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Diverse team working together, for Landing Page Hero"
+      },
+      {
+        "category": "test_interface_preview",
+        "url": "https://images.unsplash.com/photo-1565687981296-535f09db714e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHw0fHxmb2N1c2VkJTIwcHJvZ3JhbW1lciUyMGNvZGluZ3xlbnwwfHx8fDE3Njc1NDc5MzZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Focused programmer, for 'How it Works' section"
+      },
+      {
+        "category": "office_environment",
+        "url": "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzY3NTQ3OTM3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern office, for 'For Recruiters' section"
+      }
+    ],
+    "icons": "Lucide React (default). Use simple, stroke-based icons."
+  },
+  "3d_libraries": {
+    "primary": "Framer Motion (2D animations)",
+    "secondary": "Recharts (Data Visualization)",
+    "optional": "React Force Graph (for Skill Matching Network - only if needed)"
+  },
+  "instructions_to_main_agent": [
+    "Implement the 'Swiss & High-Contrast' theme strictly. No gradients on backgrounds.",
+    "Use 'Plus Jakarta Sans' for all headings. Import from Google Fonts.",
+    "Use 'JetBrains Mono' for the code editor in the test interface.",
+    "For the Dashboard, use the 'Control Room' grid strategy. Dense, information-rich.",
+    "For the Landing Page, use the 'Tetris' grid strategy. Asymmetric, artistic.",
+    "Ensure the 'Tracing Beam' effect is used on the 'Top Candidates' card in the recruiter dashboard.",
+    "Implement the 'Tab Switch Warning' as a high-contrast Red overlay/modal.",
+    "Use 'Sonner' for all toast notifications (e.g., 'Face not detected', 'Time remaining').",
+    "All interactive elements MUST have 'data-testid' attributes."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add '.App { text-align: center; }' in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts",
+    "Sonner component are located in '/app/src/components/ui/sonner.tsx'"
+  ]
+}
