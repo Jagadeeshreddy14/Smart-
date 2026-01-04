@@ -34,6 +34,10 @@ security = HTTPBearer()
 app = FastAPI()
 api_router = APIRouter(prefix="/api")
 
+@api_router.get("/")
+async def root():
+    return {"message": "HirePro API is running", "status": "ok"}
+
 class User(BaseModel):
     model_config = ConfigDict(extra="ignore")
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
